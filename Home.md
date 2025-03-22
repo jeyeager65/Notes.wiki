@@ -1,1 +1,1 @@
-Welcome to the Notes wiki!
+This is a random collection of thoughts and ideas as I play with the Github Wiki functionality.
