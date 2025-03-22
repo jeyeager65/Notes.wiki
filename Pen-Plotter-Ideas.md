@@ -1,21 +1,19 @@
-# Pen Plotter Ideas
+# Save State and Resume on Start
 
-## Save State and Resume on Start
+# Auto Advance Pencil
 
-## Auto Advance Pencil
+# Gcode Games
 
-## Gcode Games
+## Tic Tac Toe
 
-### Tic Tac Toe
+## Hangman
 
-### Hangman
+# Gcode Alphabet
 
-## Gcode Alphabet
+# Wireless Pendant Updates
 
-## Wireless Pendant Updates
-
-### Improve Joystick Performance
+## Improve Joystick Performance
 - Need to read acceleration values from config
 
-### Pen Up/Down Toggling
+## Pen Up/Down Toggling
 - Connect joystick button and use to trigger macro to toggle pen up/down
